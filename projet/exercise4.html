@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exo5</title>
+</head>
+<body>
+    <h2> tableau de nombres</h2>
+    <div id="output" class="result-box"></div>
+    <script>
+        const output = document.getElementById('output');
+
+        // 1. Création du tableau initial
+        let nombres = [1, 3, 8, 10, 27];
+        let affichage = `<p>Tableau initial : [${nombres}]</p>`;
+
+        // 2. Ajouter un nouvel élément à la fin (.push)
+        nombres.push(35);
+        affichage += `<p>Après ajout de 35 : [${nombres}]</p>`;
+
+        // 3. Supprimer un élément spécifique (ex: le nombre 89)
+        // On trouve l'index de l'élément, puis on utilise splice
+        const valeurASupprimer = 8;
+        const index = nombres.indexOf(valeurASupprimer);
+        if (index !== -1) {
+             nombres.splice(index, 1);
+        }
+        affichage += `<p>Après suppression de ${valeurASupprimer} : [${nombres}]</p>`;
+
+        // 4. Trier le tableau dans l'ordre croissant (.sort)
+        // Note : Il faut une fonction de comparaison pour les nombres
+        nombres.sort((a, b) => a - b);
+        affichage += `<p><strong>Tableau trié (croissant) : [${nombres}]</strong></p>`;
+
+        // Affichage final dans le HTML
+        output.innerHTML = affichage;
+    </script>
+</body>
+</html>

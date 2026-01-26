@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exo4</title>
+</head>
+<body>
+    <h3>Heure Système Actuelle</h3>
+    <form>
+    <!-- Zone de saisie pour afficher l'heure -->
+    <input type="text" id="horloge" readonly>
+    </form>
+    <script>
+        function actualiserHeure() {
+            const maintenant = new Date();
+
+            // Extraction des composants avec ajout d'un zéro initial si nécessaire
+            const heures = String(maintenant.getHours()).padStart(2, '0');
+            const minutes = String(maintenant.getMinutes()).padStart(2, '0');
+            const secondes = String(maintenant.getSeconds()).padStart(2, '0');
+
+            // Formatage de l'heure en HH:MM:SS
+            const heureFormatee = `${heures}:${minutes}:${secondes}`;
+
+            // Mise à jour de la valeur de l'input
+            document.getElementById('horloge').value = heureFormatee;
+
+            // Rappel de la fonction après 1 seconde (1000 ms)
+              setTimeout(actualiserHeure, 1000);
+        }
+
+        // Premier appel pour lancer l'horloge immédiatement
+        actualiserHeure();
+    </script>
+</body>
+</html>

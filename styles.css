@@ -1,0 +1,159 @@
+/* Variables de couleurs */
+:root {
+    --primary-cyan: #00E5BC;
+    --dark-bg: #121212;
+    --card-bg: #F4F7F6;
+    --text-color: #333;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    scroll-behavior: smooth;
+}
+
+header {
+    background: var(--dark-bg);
+    color: var(--white);
+    padding: 1.5rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo { font-weight: 700; font-size: 1.2rem; }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 2rem; }
+.nav-links a { color: var(--white); text-decoration: none; font-size: 0.9rem; transition: 0.3s; }
+.nav-links a:hover { color: var(--primary-cyan); }
+
+/*Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 100px 10%;
+    min-height: 80vh;
+}
+
+.hero-content h1 { font-size: 2.5rem; max-width: 600px; margin-bottom: 2rem; }
+.highlight { color: var(--primary-cyan); }
+.highlight-bg { background: rgba(0, 229, 188, 0.2); padding: 0 5px; }
+
+.btn-main {
+    background: var(--primary-cyan);
+    color: var(--white);
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+}
+
+/* Section Titres */
+.section-title { color: var(--primary-cyan); text-align: center; margin-bottom: 50px; font-size: 2rem; }
+.section-title-dark { text-align: center; margin-bottom: 50px; font-size: 2rem; }
+
+/* A propos */
+.about { padding: 80px 10%; }
+.about-container { display: flex; align-items: center; gap: 50px; }
+.about-text { flex: 1; }
+.image-circle {
+    width: 300px;
+    height: 300px;
+    border: 5px solid var(--primary-cyan);
+    border-radius: 50%;
+    overflow: hidden;
+}
+.image-circle img { width: 100%; height: 100%; object-fit: cover; }
+
+/* Projets */
+.projects { background: #fff; padding: 80px 10%; }
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: var(--card-bg);
+    padding: 40px 25px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.project-card:hover { transform: translateY(-10px); }
+.tags { display: block; margin: 20px 0; color: #777; font-size: 0.8rem; }
+.btn-view {
+    background: var(--primary-cyan);
+    color: white;
+    padding: 8px 30px;
+    text-decoration: none;
+    border-radius: 20px;
+}
+
+/* Skills */
+.skills { padding: 80px 10%; background: #fff; }
+.skills-container { display: flex; gap: 40px; justify-content: center; }
+.skill-box {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    flex: 1;
+    max-width: 450px;
+}
+
+.skill-item { margin-bottom: 20px; }
+.progress-bar {
+    background: #e0e0e0;
+    height: 8px;
+    border-radius: 10px;
+    margin-top: 8px;
+}
+
+.fill {
+    background: var(--primary-cyan);
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* Contacts */
+.contact { background: var(--dark-bg); color: var(--white); padding: 80px 10%; text-align: center; }
+.cyan-text { color: var(--primary-cyan); }
+#contact-form { max-width: 700px; margin: 40px auto 0; text-align: left; }
+.form-row { display: flex; gap: 20px; }
+.input-group { flex: 1; margin-bottom: 20px; display: flex; flex-direction: column; }
+.input-group label { font-size: 0.8rem; margin-bottom: 5px; }
+input, textarea {
+    padding: 12px;
+    border-radius: 5px;
+    border: none;
+    background: #fff;
+}
+.btn-submit {
+    width: 150px;
+    padding: 12px;
+    background: var(--primary-cyan);
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0;
+}
+
+/* Footer */
+footer { padding: 40px; background: #fff; text-align: center; font-size: 0.8rem; border-top: 1px solid #eee; }

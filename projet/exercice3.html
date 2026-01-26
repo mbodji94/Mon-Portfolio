@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exo3</title>
+</head>
+<body>
+    <h2>Calcul de Date</h2>
+    
+    <form id="dateForm">
+        <label for="dateInput">Saisissez une date (JJ-MM-AAAA) :</label>
+        <input type="text" id="dateInput" placeholder="Ex: 15-05-2026" required>
+        <button type="submit">Analyser la date</button>
+    </form>
+    <div id="affichage">
+        <p>Jour : <span id="jour" class="result">-</span></p>
+        <p>Mois : <span id="mois" class="result">-</span></p>
+        <p>Année : <span id="annee" class="result">-</span></p>
+        <p>Différence avec aujourd'hui : <span id="difference" class="result">-</span> jours</p>
+    </div>
+    <script>
+        document.getElementById('dateForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const input = document.getElementById('dateInput').value;
+            // Séparer la chaîne JJ-MM-AAAA
+            const parts = input.split('-');
+            
+            if (parts.length === 3) {
+                const jourSaisi = parseInt(parts[0], 10);
+                const moisSaisi = parseInt(parts[1], 10) - 1; // Les mois vont de 0 à 11 en JS
+                const anneeSaisi = parseInt(parts[2], 10);
+
+                // Création de l'objet Date
+                const dateObjet = new Date(anneeSaisi, moisSaisi, jourSaisi);
+                // Vérification de la validité de la date
+                if (!isNaN(dateObjet.getTime())) {
+                    // Affichage des composants
+                    document.getElementById('jour').textContent = dateObjet.getDate();
+                    document.getElementById('mois').textContent = dateObjet.getMonth() + 1;
+                    document.getElementById('annee').textContent = dateObjet.getFullYear();
+
+                    // différence en jours
+                    const dateActuelle = new Date(); 
+                    
+                    // Calcul en millisecondes puis conversion en jours
+                    // Math.abs pour avoir une valeur positive que la date soit passée ou future
+                    const diffMs = dateObjet - dateActuelle;
+                    const diffJours = Math.ceil(diffMs / (1000 * 60 * 60 * 24));
+                    document.getElementById('difference').textContent = diffJours;
+                } else {
+                    alert("Format de date invalide. Utilisez JJ-MM-AAAA");
+                }
+            } else {
+                alert("Veuillez respecter le format JJ-MM-AAAA");
+            }
+        });
+    </script>
+</body>
+</html>

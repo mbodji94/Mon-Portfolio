@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio MBAYE Mbodji</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">MBAYE Mbodji</div>
+            <ul class="nav-links">
+                <li><a href="#home">Accueil</a></li>
+                <li><a href="#about">A propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#skills">Compétences</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Je suis <span class="highlight">Mbodji</span>, Je suis Mbodji, manager du système d'informations <span class="highlight-bg">junior !</span></h1>
+            <a href="#projects" class="btn-main">Voir mes projets</a>
+        </div>
+        <div class="hero-illustration">
+            <img src="image/manageSI.png" alt="Manager SI">
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <h2 class="section-title">A propos</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <p>Je m'appelle Mbodji, passionné par par l'innovation technologique et son impact sur la performance des entreprises <strong>je suis un Manager de Systèmes d'Information chevronné avec plus de deux ans d'expériences dans la transformation digitale et la gestion d'infrastructures IT complexes</strong>, passionné par la <strong>création de sites web modernes et interactifs</strong>.</p>.</p> <p>Mon approche allie une vision stratégique à une solide expertise opérationnelle.</p>
+                <p>J'accompagne les entreprises dans la modernisation de leurs SI, l'optimisation des processus, la cybersécurité et la gestion de projets transverses</p>
+                <p>J'adore transformer mes idées en projets concrets et expérimenter avec les nouvelles technologies.</p>
+                <a href="CV_MbodjiMBAYE.pdf" class="btn-cyan">Télécharger mon CV</a>
+            </div>
+            <div class="about-image">
+                <div class="image-circle">
+                    <img src="image/profil.jpg" alt="Photo de profil">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title">Mes Projets</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <p>Implémentation d'un ERP ou CRM.</p>
+                <span class="tags">#Odoo, #SAGE 100, #SAP</span>
+                <a href="projet/exercice3.html" class="btn-view">Voir</a>
+            </div>
+            <div class="project-card">
+                <p>Audit et Refonte de la Sécurité Informatique.</p>
+                <span class="tags">#GPO, #IAM, #RGPD</span>
+                <a href="projet/exercise4.html" class="btn-view">Voir</a>
+            </div>
+            <div class="project-card">
+                <p>Automatisation des Processus IT.</p>
+                <span class="tags">#PowerShell, #Bash</span>
+                <a href="projet/temps_reel.html" class="btn-view">Voir</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2 class="section-title-dark">Mes Compétences</h2>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h3>Soft Skills</h3>
+                <div class="skill-item">
+                    <span>Communication et Leadership </span>
+                    <div class="progress-bar"><div class="fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Esprit d'analyse et de synthèse</span>
+                    <div class="progress-bar"><div class="fill" style="width: 65%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Capacité d'adaptation et résilience</span>
+                    <div class="progress-bar"><div class="fill" style="width: 85%;"></div></div>
+                </div>
+            </div>
+            <div class="skill-box">
+                <h3>Hard Skills</h3>
+                <div class="skill-item">
+                    <span>Gestion Infrastructure et Sécurité </span>
+                    <div class="progress-bar"><div class="fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Gestion de Projet</span>
+                    <div class="progress-bar"><div class="fill" style="width: 75%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Architecture SI</span>
+                    <div class="progress-bar"><div class="fill" style="width: 70%;"></div></div>
+                </div>
+                <div class="skill-item">
+                    <span>Veille technologique </span>
+                    <div class="progress-bar"><div class="fill" style="width: 85%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-header">
+            <h2>Vous avez des soucis <span class="cyan-text">en Management SI?</span></h2>
+            <h3>Veuilez nous <span class="cyan-text">contacter</span></h3>
+        </div>
+        <form id="contact-form">
+            <div class="form-row">
+                <div class="input-group">
+                    <label>Votre prénom</label>
+                    <input type="text" id="firstname" required>
+                </div>
+                <div class="input-group">
+                    <label>Votre nom</label>
+                    <input type="text" id="lastname" required>
+                </div>
+            </div>
+            <div class="input-group">
+                <label>Votre sujet</label>
+                <input type="text" id="subject" required>
+            </div>
+            <div class="input-group">
+                <textarea id="message" rows="6" placeholder="Votre message..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Envoyer</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>Designed by <span class="cyan-text">Mbodji</span> with HTML CSS JS</p>
+            <p>Tous droits réservés - 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
